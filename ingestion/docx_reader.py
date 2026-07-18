@@ -1,5 +1,5 @@
+from docx import Document
 def extract_doc(path):
-    from docx import Document
 
     doc=Document(path)
     text=""
